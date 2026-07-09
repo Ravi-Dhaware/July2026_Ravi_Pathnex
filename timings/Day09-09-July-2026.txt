@@ -1,0 +1,14 @@
+# #What I did today
+1)3 hours attended the morning class which is on AWS in which i learned about session manager,S3,route53,etc.
+2)1.5 hourAfter some time watched video in 1.5k speed and commented on youtube video.
+3)3 hours watched previous batch video and learned about aws.
+4)1 hour written code for day 9 and learned and got understand  about the this code from chat gpt.explained each and every line of code.
+5)attended evening session at 7:00pm to 7:30 pm and given introduction of myself and also talked about morning session topic.
+6)finally pushed the code of coding pratice and daily activity of full day over the git hub repository.
+
+
+# #Tomorrow's Task
+1)i will watch videos of  previous batch on AWS services.
+2)i will create file of daily activity and coding pratice.
+3)i will the push code for day 10 over the git hub repository.
+4)i will read the interview quetions of aws.
