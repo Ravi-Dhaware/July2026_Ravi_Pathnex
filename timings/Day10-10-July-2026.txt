@@ -1,5 +1,5 @@
 # #What I did today
-1)2.5 hours attended the morning class which is on AWS he covered topics such as KMS,REDSHFT,SSM,RDS,AURORA,ETC.
+1)2.5 hours attended the morning class which is on AWS he covered topics such as KMS,REDSHIFT,SSM,RDS,AURORA,ETC.
 2)1.5 hourAfter some time watched video in 1.5k speed and commented on youtube video.
 3)3 hours watched previous batch video and learned about aws.
 4)1 hour written code for day 10 and learned and got understand  about the this code from chat gpt.explained each and every line of code.
